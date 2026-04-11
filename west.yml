@@ -12,4 +12,10 @@ manifest:
           - hal_nxp
           - hal_stm32
           - hal_nordic
+          - hal_espressif
+          - mcuboot
+          - tinycrypt
+          - mbedtls
+          - zcbor
+          - littlefs
         path-prefix: deps
