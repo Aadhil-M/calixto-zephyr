@@ -1,1 +1,1 @@
-This repo contains the zephyr support for Avnet maaxboard rt
+This repo contains the zephyr support for Calixto SoMs
