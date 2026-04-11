@@ -18,4 +18,3 @@ manifest:
           - mbedtls
           - zcbor
           - littlefs
-        path-prefix: deps
