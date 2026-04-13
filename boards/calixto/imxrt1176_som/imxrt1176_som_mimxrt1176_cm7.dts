@@ -16,8 +16,7 @@ chosen {
     zephyr,flash-controller = &S26KS256;
     zephyr,flash = &S26KS256;
     zephyr,code-partition = &slot0_partition;
-    //zephyr,sram = &sdram0;
-		zephyr,sram = &dtcm;
+    zephyr,sram = &sdram0;
     zephyr,dtcm = &dtcm;
     zephyr,itcm = &itcm;
     zephyr,console = &lpuart1;
@@ -28,9 +27,9 @@ chosen {
 };
 
 	sdram0: memory@80000000 {
-
+		/* W9812G6KB-6J */
 		device_type = "memory";
-		reg = <0x80000000 DT_SIZE_M(32)>;
+		reg = <0x80000000 DT_SIZE_M(16)>;
 	};
 };
 
