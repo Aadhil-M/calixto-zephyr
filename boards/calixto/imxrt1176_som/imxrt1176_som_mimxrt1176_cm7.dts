@@ -10,8 +10,8 @@
 
 
 chosen {
-    zephyr,flash-controller = &is25wp128;
-    zephyr,flash = &is25wp128;
+    zephyr,flash-controller = &is25fl128;
+    zephyr,flash = &is25fl128;
     zephyr,code-partition = &slot0_partition;
     zephyr,sram = &sdram0;
 	
