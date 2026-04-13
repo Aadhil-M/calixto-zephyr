@@ -9,8 +9,8 @@
 	compatible = "nxp,mimxrt1176";
 
 	chosen {
-    zephyr,flash-controller = &is25wp128;
-    zephyr,flash = &is25wp128;
+    zephyr,flash-controller = &is25fl128;
+    zephyr,flash = &is25fl128;
     zephyr,sram = &sdram0;
     nxp,m4-partition = &slot1_partition;
 	};
