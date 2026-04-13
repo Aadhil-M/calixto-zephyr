@@ -11,6 +11,6 @@ toolchain:
   - zephyr
   - gnuarmemb
   - xtools
-ram: 256
-flash: 32768
+ram: 128
+flash: 128
 vendor: nxp
