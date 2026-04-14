@@ -9,8 +9,6 @@ if(CONFIG_SOC_MIMXRT1176_CM7 OR CONFIG_SECOND_CORE_MCUX)
   board_runner_args(linkserver "--core=cm7")
 elseif(CONFIG_SOC_MIMXRT1176_CM4)
   board_runner_args(pyocd "--target=mimxrt1170_cm4")
-  # Note: Please use JLINK above V7.50 (only supports running cm4 image when
-  # debugging because default boot core on board is cm7)
   board_runner_args(jlink "--device=MIMXRT1176xxxA_M4")
   board_runner_args(linkserver "--device=MIMXRT1176xxxxx:MIMXRT1176-SOM")
   board_runner_args(linkserver "--core=cm4")
