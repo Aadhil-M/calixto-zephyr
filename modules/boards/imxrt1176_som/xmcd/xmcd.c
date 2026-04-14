@@ -23,16 +23,14 @@ __attribute__((section(".boot_hdr.xmcd_data"), used))
 #endif
 
 const uint32_t xmcd_data[] = {
-    /* Tag = 0xC, Version = 0, Memory Interface: SEMC, Instance: 0 - ignored,
-    Configuration block type: 0 - Ignored(Handled inside the SDRAM configuration structure)
-    Configuration block size: 13 (4-byte header + 9-byte option block) */
+    /* Tag = 0xC, Version = 0, Memory Interface: SEMC */
     0xC010000D,
-    /* Magic_number = 0xA1, Version = 1, Config_option: Simplified, SDRAM clock: 198MHz */
+    /* Magic_number = 0xA1, Version = 1 */
     0xC60001A1,
     /* SDRAM CS0 size: 16MBytes */
     0x00000000,
     /* Port_size: 32-bit */
-    0x02};
+    0x01};
 
 #endif /* XIP_BOOT_HEADER_XMCD_ENABLE */
 #endif /* XIP_BOOT_HEADER_ENABLE */
